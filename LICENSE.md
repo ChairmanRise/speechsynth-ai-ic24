@@ -1,4 +1,4 @@
-# 
+# Oficial SpeechSynth kit de ferramentas. Baixe e instale com binários verificados e verificação de compatibilidade — rápido, seguro e fácil de usar.
 
 
 
